@@ -25,12 +25,9 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
-          with:
-            packages: platform-tools
 
       - name: Install Android build tools
-        run: |
-          sdkmanager "platforms;android-35" "build-tools;35.0.0" "ndk;25.1.8937393" "cmake;3.22.1"
+        run: sdkmanager "platforms;android-35" "build-tools;35.0.0" "ndk;25.1.8937393" "cmake;3.22.1"
 
       - name: Build debug APK
         run: |
