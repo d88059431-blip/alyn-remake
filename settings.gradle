@@ -1,7 +1,8 @@
 pluginManagement {
     repositories {
         google()
-        mavenCentral()
+        maven { url "https://maven.aliyun.com/repository/central" }
+            mavenCentral()
         gradlePluginPortal()
         maven { url "https://maven.aliyun.com/repository/google" }
         maven { url "https://maven.aliyun.com/repository/jcenter" }
@@ -11,7 +12,8 @@ pluginManagement {
 buildscript {
     repositories {
         google()
-        mavenCentral()
+        maven { url "https://maven.aliyun.com/repository/central" }
+            mavenCentral()
         gradlePluginPortal()
         maven { url "https://maven.aliyun.com/repository/google" }
         maven { url "https://maven.aliyun.com/repository/jcenter" }
@@ -29,7 +31,8 @@ dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
-        mavenCentral()
+        maven { url "https://maven.aliyun.com/repository/central" }
+            mavenCentral()
         maven { url "https://maven.aliyun.com/repository/google" }
         maven { url "https://maven.aliyun.com/repository/jcenter" }
     }
