@@ -174,7 +174,15 @@ DECL_HOOK(sa::CPedModelInfo *, CModelInfo_AddPedModel, int id)
 
 	typedef sa::CStore<sa::CPedModelInfo, 278> PedModelStore;
 	auto ms_pedModelStore = g_saSym->Abs<PedModelStore *>(addr::ms_pedModelStore);
-	ms_pedModelStore->AddItem();
+	if (ms_pedModelStore && ms_pedModelStore->m_nCount < 278)
+        {
+            ms_pedModelStore->AddItem();
+        }
+        else
+        {
+            spdlog::error("Ped model store full: id={}, count={}",
+                          id, ms_pedModelStore ? ms_pedModelStore->m_nCount : 0);
+        }
 
 	// CClumpModelInfo::Init
 	model->Init();
