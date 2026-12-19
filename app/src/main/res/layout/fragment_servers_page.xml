@@ -1,14 +1,58 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/fragment_container"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="18dp"
     android:background="@color/play">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DREAM RP"
+        android:textColor="#FFFFFF"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="12dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SELECT YOUR SERVER"
+        android:textColor="#DDFFFFFF"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="18dp" />
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/serversView"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_marginTop="@dimen/_20sdp"
+        android:layout_height="0dp"
+        android:layout_weight="1"
         android:scrollbars="vertical" />
-</RelativeLayout>
+
+    <TextView
+        android:id="@+id/selectedServerLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SELECTED: SERVER 1"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/playNowButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="PLAY NOW"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>

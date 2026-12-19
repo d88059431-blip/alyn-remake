@@ -125,6 +125,13 @@ public class SAMP extends GTASA {
         Log.i(TAG, "Game directory: " + gameDir);
 
         try {
+            if (!DreamRPResourceInstaller.install(this, gameDir)) {
+                Log.e(TAG, "Dream RP resources installation failed.");
+                Toast.makeText(this, "Dream RP files install failed", Toast.LENGTH_LONG).show();
+                finish();
+                return;
+            }
+
             initializeSAMP(ui, gameDir, getSharedPreferences("samp_settings", Context.MODE_PRIVATE).getBoolean("offline_mode", false));
         } catch (UnsatisfiedLinkError e) {
             Log.e(TAG, Objects.requireNonNull(e.getMessage()));

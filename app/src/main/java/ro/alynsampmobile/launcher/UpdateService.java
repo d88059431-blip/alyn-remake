@@ -346,14 +346,17 @@ public class UpdateService extends Service {
     }
 
     private void downloadGameFiles() {
-        Log.i("UpdateService", "Download Game Files (Parallel Multi-threaded Engine)");
+        Log.i("UpdateService", "Download Dream RP Game Files");
+
         mDownloadFailedOffset = 0;
         final ArrayList<FileData> tempUpdateFiles = new ArrayList<>(mUpdateFiles);
         mUpdateFiles.clear();
 
         final AtomicLong currentBytes = new AtomicLong(0);
         final AtomicInteger completedFiles = new AtomicInteger(0);
+        final AtomicInteger failedFiles = new AtomicInteger(0);
         final AtomicLong lastUiUpdateTime = new AtomicLong(System.currentTimeMillis());
+
         final OkHttpClient downloadClient = new OkHttpClient.Builder()
                 .connectTimeout(30, TimeUnit.SECONDS)
                 .readTimeout(60, TimeUnit.SECONDS)
@@ -361,53 +364,69 @@ public class UpdateService extends Service {
 
         sendLoadingScreen(false, "", 0, 0);
 
-        // 4 concurrent parallel worker threads
         ExecutorService executor = Executors.newFixedThreadPool(4);
 
-        for (int i = 0; i < tempUpdateFiles.size(); i++) {
-            final FileData fileData = tempUpdateFiles.get(i);
+        for (FileData fileData : tempUpdateFiles) {
             executor.submit(() -> {
+                File targetFile = null;
+                File tempFile = null;
+                boolean success = false;
+
                 try {
-                    File targetFile = new File(getExternalFilesDir(null), fileData.getPath());
+                    targetFile = new File(getExternalFilesDir(null), fileData.getPath());
+
                     File parentDir = targetFile.getParentFile();
-                    if (parentDir != null && !parentDir.exists()) {
-                        parentDir.mkdirs();
+                    if (parentDir != null && !parentDir.exists()
+                            && !parentDir.mkdirs()) {
+                        throw new RuntimeException("Cannot create directory: " + parentDir);
                     }
 
-                    // Check if file already exists with exact size (Resume / Skip support)
-                    if (targetFile.exists() && targetFile.length() == fileData.getSize() && fileData.getSize() > 0) {
+                    if (targetFile.exists()
+                            && fileData.getSize() > 0
+                            && targetFile.length() == fileData.getSize()) {
                         currentBytes.addAndGet(fileData.getSize());
-                        completedFiles.incrementAndGet();
-                        return;
-                    }
+                        success = true;
+                    } else {
+                        tempFile = new File(targetFile.getAbsolutePath() + ".download");
+                        Request request = new Request.Builder()
+                                .url(fileData.getUrl())
+                                .build();
 
-                    File tempFile = new File(targetFile.getAbsolutePath() + ".download");
-                    Request request = new Request.Builder().url(fileData.getUrl()).build();
+                        for (int attempt = 0; attempt < 3 && !success; attempt++) {
+                            if (tempFile.exists()) {
+                                tempFile.delete();
+                            }
 
-                    boolean success = false;
-                    for (int attempt = 0; attempt < 3 && !success; attempt++) {
-                        try (Response response = downloadClient.newCall(request).execute()) {
-                            if (response.isSuccessful() && response.body() != null) {
+                            try (Response response = downloadClient.newCall(request).execute()) {
+                                if (!response.isSuccessful() || response.body() == null) {
+                                    throw new RuntimeException("HTTP download failed: " + response.code());
+                                }
+
                                 try (InputStream is = response.body().byteStream();
                                      FileOutputStream fos = new FileOutputStream(tempFile)) {
                                     byte[] buffer = new byte[32768];
                                     int read;
+
                                     while ((read = is.read(buffer)) != -1) {
                                         fos.write(buffer, 0, read);
                                         long nowBytes = currentBytes.addAndGet(read);
-
                                         long nowTime = System.currentTimeMillis();
+
                                         if (nowTime - lastUiUpdateTime.get() > 100) {
                                             lastUiUpdateTime.set(nowTime);
+
                                             Message outMsg = Message.obtain(mInHandler, 4);
-                                            outMsg.getData().putString(NotificationCompat.CATEGORY_STATUS, UpdateActivity.UpdateStatus.DownloadGameFiles.name());
+                                            outMsg.getData().putString(
+                                                    NotificationCompat.CATEGORY_STATUS,
+                                                    UpdateActivity.UpdateStatus.DownloadGameFiles.name());
                                             outMsg.getData().putBoolean("withProgress", true);
                                             outMsg.getData().putLong("current", nowBytes);
                                             outMsg.getData().putLong("total", mUpdateFilesSizeTotal);
                                             outMsg.getData().putString("filename", fileData.getName());
-                                            outMsg.getData().putLong("totalfiles", (long) tempUpdateFiles.size());
-                                            outMsg.getData().putLong("currentfile", (long) completedFiles.get());
+                                            outMsg.getData().putLong("totalfiles", tempUpdateFiles.size());
+                                            outMsg.getData().putLong("currentfile", completedFiles.get());
                                             outMsg.replyTo = mMessenger;
+
                                             if (mActivityMessenger != null) {
                                                 try {
                                                     mActivityMessenger.send(outMsg);
@@ -416,42 +435,85 @@ public class UpdateService extends Service {
                                             }
                                         }
                                     }
+
                                     fos.flush();
                                 }
 
-                                if (targetFile.exists()) {
-                                    targetFile.delete();
+                                if (!tempFile.exists()
+                                        || (fileData.getSize() > 0
+                                        && tempFile.length() != fileData.getSize())) {
+                                    throw new RuntimeException("Downloaded file size mismatch: " + fileData.getPath());
                                 }
-                                tempFile.renameTo(targetFile);
+
+                                if (targetFile.exists() && !targetFile.delete()) {
+                                    throw new RuntimeException("Cannot replace file: " + fileData.getPath());
+                                }
+
+                                if (!tempFile.renameTo(targetFile)) {
+                                    throw new RuntimeException("Cannot move downloaded file: " + fileData.getPath());
+                                }
+
                                 success = true;
-                            }
-                        } catch (Exception e) {
-                            if (attempt == 2) {
-                                Log.e("UpdateService", "Failed to download " + fileData.getPath() + ": " + e.getMessage());
-                            }
-                            try {
-                                Thread.sleep(500);
-                            } catch (InterruptedException ignored) {
+
+                            } catch (Exception e) {
+                                Log.e("UpdateService",
+                                        "Download attempt " + (attempt + 1)
+                                                + " failed: " + fileData.getPath(), e);
+
+                                if (tempFile.exists()) {
+                                    tempFile.delete();
+                                }
+
+                                if (attempt < 2) {
+                                    try {
+                                        Thread.sleep(500);
+                                    } catch (InterruptedException interrupted) {
+                                        Thread.currentThread().interrupt();
+                                        break;
+                                    }
+                                }
                             }
                         }
                     }
 
-                    completedFiles.incrementAndGet();
+                    if (!success) {
+                        failedFiles.incrementAndGet();
+                        Log.e("UpdateService", "File download failed: " + fileData.getPath());
+                    }
+
                 } catch (Exception e) {
-                    e.printStackTrace();
+                    failedFiles.incrementAndGet();
+                    Log.e("UpdateService", "File processing failed: " + fileData.getPath(), e);
+                } finally {
+                    completedFiles.incrementAndGet();
                 }
             });
         }
 
         executor.shutdown();
+
         new Thread(() -> {
+            boolean finished = false;
+
             try {
-                executor.awaitTermination(2, TimeUnit.HOURS);
+                finished = executor.awaitTermination(2, TimeUnit.HOURS);
             } catch (InterruptedException e) {
-                e.printStackTrace();
+                Thread.currentThread().interrupt();
+                Log.e("UpdateService", "Download wait interrupted", e);
             }
 
             sendLoadingScreen(false, "", 0, 0);
+
+            if (!finished || failedFiles.get() > 0) {
+                mDownloadFailedOffset = failedFiles.get();
+                Log.e("UpdateService",
+                        "Dream RP download incomplete. Failed files: " + mDownloadFailedOffset);
+                setUpdateStatus(UpdateActivity.UpdateStatus.Undefined);
+                return;
+            }
+
+            mDownloadFailedOffset = 0;
+            Log.i("UpdateService", "All game files downloaded successfully.");
             updateGame();
         }).start();
     }

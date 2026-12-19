@@ -114,6 +114,14 @@ DECL_HOOK(int, OS_FileOpen, int a1, uintptr_t handle, char *name, int a2)
 		goto ret;
 	}
 
+    if (!strncmp(name, "DATA\\DEFAULT.DAT", 16))
+    {
+        spdlog::info("Loading Dream RP default.dat...");
+        sprintf(path, "SAMP\\default.dat");
+        name = path;
+        goto ret;
+    }
+
 	if (!strncmp(name, "DATA\\GTA.DAT", 12))
 	{
 		spdlog::info("Loading gta.dat..");

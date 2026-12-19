@@ -6,136 +6,118 @@ import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
-import androidx.appcompat.app.AlertDialog;
+import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
-import androidx.fragment.app.FragmentManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 
+import com.google.android.material.button.MaterialButton;
 import com.joom.paranoid.Obfuscate;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import ro.alynsampmobile.launcher.R;
-import ro.alynsampmobile.launcher.databinding.FragmentServersPageBinding;
 import ro.alynsampmobile.launcher.ui.adapter.ServerPickerAdapter;
+import ro.alynsampmobile.launcher.utils.Utils;
 
 @Obfuscate
 public class ServersPageFragment extends Fragment {
 
-    private FragmentServersPageBinding binding;
-    private ServerPickerAdapter menuAdapter;
-    private List<ServerPickerAdapter.DataClass> menuList;
-    private long lastClickTime = 0;
-    private static final long CLICK_DELAY = 500;
+    private String selectedServer = "SERVER 1";
+    private TextView selectedServerLabel;
+    private ServerPickerAdapter adapter;
 
-    private final FragmentManager.OnBackStackChangedListener backStackListener = () -> {
-        if (isAdded() && getParentFragmentManager().getBackStackEntryCount() == 0) {
-            showMenuOptions();
-        }
-    };
-
+    @Nullable
     @Override
-    public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
-        binding = FragmentServersPageBinding.inflate(inflater, container, false);
-        return binding.getRoot();
+    public View onCreateView(@NonNull LayoutInflater inflater,
+                             @Nullable ViewGroup container,
+                             @Nullable Bundle savedInstanceState) {
+        return inflater.inflate(R.layout.fragment_servers_page, container, false);
     }
 
     @Override
-    public void onViewCreated(@NonNull View view, Bundle savedInstanceState) {
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
-        binding.serversView.setLayoutManager(new LinearLayoutManager(getContext()));
-        binding.serversView.setHasFixedSize(true);
+        RecyclerView serversView = view.findViewById(R.id.serversView);
+        selectedServerLabel = view.findViewById(R.id.selectedServerLabel);
+        MaterialButton playNowButton = view.findViewById(R.id.playNowButton);
 
-        menuList = getMenuList();
-        menuAdapter = getMenuAdapter();
-        binding.serversView.setAdapter(menuAdapter);
+        serversView.setLayoutManager(new LinearLayoutManager(requireContext()));
+        serversView.setHasFixedSize(true);
 
-        requireActivity().getSharedPreferences("samp_settings", Context.MODE_PRIVATE).edit().putBoolean("offline_mode", false).apply();
+        List<ServerPickerAdapter.DataClass> servers = new ArrayList<>();
+        servers.add(new ServerPickerAdapter.DataClass("SERVER 1", R.drawable.partners));
+        servers.add(new ServerPickerAdapter.DataClass("SERVER 2", R.drawable.favorite));
+
+        adapter = new ServerPickerAdapter(servers, this::selectServer);
+        serversView.setAdapter(adapter);
+
+        selectServer("SERVER 1");
+
+        requireActivity()
+                .getSharedPreferences("samp_settings", Context.MODE_PRIVATE)
+                .edit()
+                .putInt("samp_version", 1)
+                .putBoolean("offline_mode", false)
+                .apply();
+
+        playNowButton.setOnClickListener(v -> launchSelectedServer());
     }
 
-    @Override
-    public void onStart() {
-        super.onStart();
-        if (isAdded()) {
-            getParentFragmentManager().addOnBackStackChangedListener(backStackListener);
+    private void selectServer(String server) {
+        selectedServer = server;
+        if (selectedServerLabel != null) {
+            selectedServerLabel.setText("SELECTED: " + server);
         }
     }
 
-    @Override
-    public void onStop() {
-        super.onStop();
-        if (isAdded()) {
-            getParentFragmentManager().removeOnBackStackChangedListener(backStackListener);
-        }
-    }
-
-    private List<ServerPickerAdapter.DataClass> getMenuList() {
-        if (menuList == null) {
-            menuList = new ArrayList<>();
-            menuList.add(new ServerPickerAdapter.DataClass(getString(R.string.partners_servers), R.drawable.partners));
-            menuList.add(new ServerPickerAdapter.DataClass(getString(R.string.favorite_servers), R.drawable.favorite));
-            menuList.add(new ServerPickerAdapter.DataClass(getString(R.string.offline_mode), R.drawable.offline));
-        }
-        return menuList;
-    }
-
-    private ServerPickerAdapter getMenuAdapter() {
-        if (menuAdapter == null) {
-            menuAdapter = new ServerPickerAdapter(getMenuList(), this::handleMenuClick);
-        }
-        return menuAdapter;
-    }
-
-    private void handleMenuClick(String title) {
-        if (System.currentTimeMillis() - lastClickTime < CLICK_DELAY) {
+    private void launchSelectedServer() {
+        if (!"SERVER 1".equals(selectedServer)) {
+            Toast.makeText(requireContext(),
+                    "SERVER 2 will be available later.",
+                    Toast.LENGTH_LONG).show();
             return;
         }
-        lastClickTime = System.currentTimeMillis();
 
-        Fragment selectedFragment = null;
+        Context context = requireContext();
 
-        if (title.equals(getString(R.string.partners_servers))) {
-            selectedFragment = new HostedServersFragment();
-        } else if (title.equals(getString(R.string.favorite_servers))) {
-            selectedFragment = new FavoriteServersFragment();
-        } else if (title.equals(getString(R.string.offline_mode))) {
-            AlertDialog alertDialog = new AlertDialog.Builder(getContext())
-                    .setTitle(R.string.offline_mode)
-                    .setMessage("Are you sure you want to start the game in offline mode?")
-                    .setPositiveButton("Yes", (dialog, which) -> {
-                        requireActivity().getSharedPreferences("samp_settings", Context.MODE_PRIVATE).edit().putBoolean("offline_mode", true).apply();
-                        // start game
-                        try {
-                            Intent intent = new Intent(requireActivity(), ro.alynsampmobile.game.SAMP.class);
-                            intent.putExtra("extra_check", "alynsampmobile1337");
-                            requireActivity().startActivity(intent);
-                        } catch (Exception e) {
-                            e.printStackTrace();
-                        }
-                    })
-                    .setNegativeButton("No", null)
-                    .create();
-            alertDialog.show();
+        String nickname = context
+                .getSharedPreferences("samp_settings", Context.MODE_PRIVATE)
+                .getString("nick_name", "samp_player");
+
+        if (nickname == null || nickname.trim().isEmpty()) {
+            nickname = "samp_player";
         }
 
-        if (selectedFragment != null && !selectedFragment.getClass().equals(getChildFragmentManager().findFragmentById(R.id.fragment_container))) {
-            binding.serversView.setVisibility(View.GONE);
+        context.getSharedPreferences("samp_settings", Context.MODE_PRIVATE)
+                .edit()
+                .putString("nick_name", nickname)
+                .putInt("samp_version", 1)
+                .putBoolean("offline_mode", false)
+                .apply();
 
-            getParentFragmentManager()
-                    .beginTransaction()
-                    .replace(R.id.fragment_container, selectedFragment)
-                    .setReorderingAllowed(true)
-                    .addToBackStack(null)
-                    .commit();
+        context.getSharedPreferences("samp_server", Context.MODE_PRIVATE)
+                .edit()
+                .putString("host", "51.83.49.125")
+                .putString("port", "29411")
+                .putString("password", "")
+                .apply();
+
+        Utils.saveSettings(context);
+
+        try {
+            Intent intent = new Intent(context, ro.alynsampmobile.game.SAMP.class);
+            intent.putExtra("extra_check", "alynsampmobile1337");
+            startActivity(intent);
+        } catch (Exception e) {
+            Toast.makeText(context, "Game launch failed: " + e.getMessage(),
+                    Toast.LENGTH_LONG).show();
         }
-    }
-
-    private void showMenuOptions() {
-        binding.serversView.setVisibility(View.VISIBLE);
-        binding.serversView.setAdapter(getMenuAdapter());
     }
 }

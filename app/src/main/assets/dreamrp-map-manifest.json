@@ -1,0 +1,1790 @@
+{
+  "game": "DreamRP",
+  "version": 1,
+  "files": [
+    {
+      "path": "DATA/DEFAULT.DAT",
+      "size": 577
+    },
+    {
+      "path": "DATA/DEFAULT.IDE",
+      "size": 4679
+    },
+    {
+      "path": "DATA/INFO.ZON",
+      "size": 28139
+    },
+    {
+      "path": "DATA/MAP.ZON",
+      "size": 436
+    },
+    {
+      "path": "data/maps/0.IPL",
+      "size": 108477
+    },
+    {
+      "path": "data/maps/1.IPL",
+      "size": 74529
+    },
+    {
+      "path": "data/maps/123.IPL",
+      "size": 18345
+    },
+    {
+      "path": "data/maps/13.IPL",
+      "size": 48
+    },
+    {
+      "path": "data/maps/2.IPL",
+      "size": 48
+    },
+    {
+      "path": "data/maps/3.IPL",
+      "size": 45304
+    },
+    {
+      "path": "data/maps/4.IPL",
+      "size": 48
+    },
+    {
+      "path": "data/maps/5.IPL",
+      "size": 51885
+    },
+    {
+      "path": "data/maps/6.IPL",
+      "size": 728
+    },
+    {
+      "path": "data/maps/8bit/beach.IPL",
+      "size": 56440
+    },
+    {
+      "path": "data/maps/8bit/dcs.IDE",
+      "size": 8133
+    },
+    {
+      "path": "data/maps/8bit/docks.IPL",
+      "size": 9534
+    },
+    {
+      "path": "data/maps/8bit/dtn_n.IPL",
+      "size": 56773
+    },
+    {
+      "path": "data/maps/8bit/dtn_s.IPL",
+      "size": 69195
+    },
+    {
+      "path": "data/maps/8bit/hispa.IPL",
+      "size": 85956
+    },
+    {
+      "path": "data/maps/8bit/hotes.IPL",
+      "size": 55949
+    },
+    {
+      "path": "data/maps/8bit/INT_1.IPL",
+      "size": 1706
+    },
+    {
+      "path": "data/maps/8bit/ints.IDE",
+      "size": 446
+    },
+    {
+      "path": "data/maps/8bit/swanks.IPL",
+      "size": 77025
+    },
+    {
+      "path": "data/maps/8bit/TIKI - \u043a\u043e\u043f\u0438\u044f.IDE",
+      "size": 23364
+    },
+    {
+      "path": "data/maps/8bit/TIKI.IDE",
+      "size": 25422
+    },
+    {
+      "path": "data/maps/8bit/TIKI_.IDE",
+      "size": 22880
+    },
+    {
+      "path": "data/maps/8bit/uni_props.IDE",
+      "size": 3434
+    },
+    {
+      "path": "data/maps/Audiozon.ipl",
+      "size": 153
+    },
+    {
+      "path": "data/maps/azure/azure.IDE",
+      "size": 2371
+    },
+    {
+      "path": "data/maps/azure/map_1.IPL",
+      "size": 3143
+    },
+    {
+      "path": "data/maps/basic/basicmap.ide",
+      "size": 212
+    },
+    {
+      "path": "data/maps/basic/basicmap.ipl",
+      "size": 326
+    },
+    {
+      "path": "data/maps/beach.ide",
+      "size": 97942
+    },
+    {
+      "path": "data/maps/beach.ipl",
+      "size": 208627
+    },
+    {
+      "path": "data/maps/beach/Nbeach.ide",
+      "size": 7332
+    },
+    {
+      "path": "data/maps/beach/Nbeach.ipl",
+      "size": 12941
+    },
+    {
+      "path": "data/maps/beach/Nbeachbt.ide",
+      "size": 5510
+    },
+    {
+      "path": "data/maps/beach/Nbeachbt.ipl",
+      "size": 9311
+    },
+    {
+      "path": "data/maps/beach/Nbeachw.ide",
+      "size": 4955
+    },
+    {
+      "path": "data/maps/beach/Nbeachw.ipl",
+      "size": 8805
+    },
+    {
+      "path": "data/maps/beach/Oceandn.ide",
+      "size": 6933
+    },
+    {
+      "path": "data/maps/beach/Oceandn.ipl",
+      "size": 12105
+    },
+    {
+      "path": "data/maps/beach/Oceandrv.ide",
+      "size": 4554
+    },
+    {
+      "path": "data/maps/beach/Oceandrv.ipl",
+      "size": 7875
+    },
+    {
+      "path": "data/maps/beach/Washintn.ide",
+      "size": 7814
+    },
+    {
+      "path": "data/maps/beach/Washintn.ipl",
+      "size": 13484
+    },
+    {
+      "path": "data/maps/beach/Washints.ide",
+      "size": 8870
+    },
+    {
+      "path": "data/maps/beach/Washints.ipl",
+      "size": 15303
+    },
+    {
+      "path": "data/maps/beach2.ipl",
+      "size": 142752
+    },
+    {
+      "path": "data/maps/bestmap.IPL",
+      "size": 50946
+    },
+    {
+      "path": "data/maps/bestpalm.IPL",
+      "size": 6284
+    },
+    {
+      "path": "data/maps/bestprops.IPL",
+      "size": 12603
+    },
+    {
+      "path": "data/maps/BRIDGES/bridge_p.IPL",
+      "size": 2531
+    },
+    {
+      "path": "data/maps/china - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 146502
+    },
+    {
+      "path": "data/maps/coms.IDE",
+      "size": 2284
+    },
+    {
+      "path": "data/maps/cou.IPL",
+      "size": 3172
+    },
+    {
+      "path": "data/maps/count.IPL",
+      "size": 11522
+    },
+    {
+      "path": "data/maps/country/countn2.ide",
+      "size": 66
+    },
+    {
+      "path": "data/maps/country/countn2.ipl",
+      "size": 150
+    },
+    {
+      "path": "data/maps/country/countrye.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/country/countrye.ipl",
+      "size": 150
+    },
+    {
+      "path": "data/maps/country/countryN.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/country/countryN.ipl",
+      "size": 150
+    },
+    {
+      "path": "data/maps/country/countryS.ide",
+      "size": 70
+    },
+    {
+      "path": "data/maps/country/countryS.ipl",
+      "size": 150
+    },
+    {
+      "path": "data/maps/country/countryW.ide",
+      "size": 70
+    },
+    {
+      "path": "data/maps/country/countryw.ipl",
+      "size": 150
+    },
+    {
+      "path": "data/maps/country/counxref.ide",
+      "size": 967
+    },
+    {
+      "path": "data/maps/cull.ipl",
+      "size": 165
+    },
+    {
+      "path": "data/maps/d_townw.IPL",
+      "size": 257313
+    },
+    {
+      "path": "data/maps/EMPTY.IPL",
+      "size": 2
+    },
+    {
+      "path": "data/maps/generic/barriers.ide",
+      "size": 1437
+    },
+    {
+      "path": "data/maps/generic/dynamic.ide",
+      "size": 4611
+    },
+    {
+      "path": "DATA/MAPS/generic/dynamic.IDE",
+      "size": 4611
+    },
+    {
+      "path": "data/maps/generic/dynamic2.ide",
+      "size": 10504
+    },
+    {
+      "path": "DATA/MAPS/generic/dynamic2.IDE",
+      "size": 10504
+    },
+    {
+      "path": "data/maps/generic/multiobj.IDE",
+      "size": 5024
+    },
+    {
+      "path": "DATA/MAPS/generic/multiobj.IDE",
+      "size": 5024
+    },
+    {
+      "path": "data/maps/generic/procobj.ide",
+      "size": 4762
+    },
+    {
+      "path": "DATA/MAPS/generic/procobj.IDE",
+      "size": 4762
+    },
+    {
+      "path": "data/maps/generic/vegepart.IDE",
+      "size": 8082
+    },
+    {
+      "path": "DATA/MAPS/generic/vegepart.IDE",
+      "size": 8082
+    },
+    {
+      "path": "data/maps/gj.IPL",
+      "size": 113
+    },
+    {
+      "path": "data/maps/gta5.IDE",
+      "size": 214
+    },
+    {
+      "path": "data/maps/gta5.IPL",
+      "size": 180
+    },
+    {
+      "path": "data/maps/harwoo.IPL",
+      "size": 13514
+    },
+    {
+      "path": "data/maps/hoboken.IPL",
+      "size": 23833
+    },
+    {
+      "path": "data/maps/ind_1.IPL",
+      "size": 25495
+    },
+    {
+      "path": "data/maps/ind_2.IPL",
+      "size": 52
+    },
+    {
+      "path": "data/maps/ind_3.IPL",
+      "size": 12498
+    },
+    {
+      "path": "data/maps/int.IDE",
+      "size": 348
+    },
+    {
+      "path": "data/maps/int.IPL",
+      "size": 444
+    },
+    {
+      "path": "data/maps/intCS.ipl",
+      "size": 221
+    },
+    {
+      "path": "data/maps/intdiaz.ipl",
+      "size": 226
+    },
+    {
+      "path": "data/maps/interior/gen_int1.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/gen_int1.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/interior/gen_int2.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/gen_int2.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/interior/gen_int3.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/gen_int3.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/interior/gen_int4.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/gen_int4.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/interior/gen_int5.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/gen_int5.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/interior/gen_intb.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/gen_intb.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/interior/int_cont.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/int_cont.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/interior/int_LA.ide",
+      "size": 256
+    },
+    {
+      "path": "data/maps/interior/int_LA.ipl",
+      "size": 726
+    },
+    {
+      "path": "data/maps/interior/int_SF.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/int_SF.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/interior/int_veg.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/int_veg.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/interior/propext.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/props.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/props2.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/savehous.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/savehous.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/interior/stadint.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/interior/stadint.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/intex.IPL",
+      "size": 3485
+    },
+    {
+      "path": "data/maps/intlu.ipl",
+      "size": 229
+    },
+    {
+      "path": "data/maps/ints.IDE",
+      "size": 1473
+    },
+    {
+      "path": "data/maps/ints_1.IPL",
+      "size": 53688
+    },
+    {
+      "path": "data/maps/intumderto.ipl",
+      "size": 227
+    },
+    {
+      "path": "data/maps/intvic1.ipl",
+      "size": 229
+    },
+    {
+      "path": "data/maps/ipl/ints_1 - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 55720
+    },
+    {
+      "path": "data/maps/islands/Bridge.ide",
+      "size": 900
+    },
+    {
+      "path": "data/maps/islands/Bridge.ipl",
+      "size": 1564
+    },
+    {
+      "path": "data/maps/islands/Cisland.ide",
+      "size": 5921
+    },
+    {
+      "path": "data/maps/islands/Cisland.ipl",
+      "size": 10408
+    },
+    {
+      "path": "data/maps/islands/Golf.ide",
+      "size": 2690
+    },
+    {
+      "path": "data/maps/islands/Golf.ipl",
+      "size": 5164
+    },
+    {
+      "path": "data/maps/islands/Islandsf.ide",
+      "size": 1922
+    },
+    {
+      "path": "data/maps/islands/Islandsf.ipl",
+      "size": 3208
+    },
+    {
+      "path": "data/maps/islands/Mansion.ide",
+      "size": 3866
+    },
+    {
+      "path": "data/maps/islands/Mansion.ipl",
+      "size": 6703
+    },
+    {
+      "path": "data/maps/islands/Starisl.ide",
+      "size": 3011
+    },
+    {
+      "path": "data/maps/islands/Starisl.ipl",
+      "size": 5307
+    },
+    {
+      "path": "data/maps/KINGS/kings1.IPL",
+      "size": 48
+    },
+    {
+      "path": "data/maps/LA/LAe.ide",
+      "size": 70
+    },
+    {
+      "path": "data/maps/LA/LAe.ipl",
+      "size": 2484
+    },
+    {
+      "path": "data/maps/LA/LAe2.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/LA/LAe2.ipl",
+      "size": 156
+    },
+    {
+      "path": "data/maps/LA/LAhills.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/LA/LAhills.ipl",
+      "size": 156
+    },
+    {
+      "path": "data/maps/LA/LAn.ide",
+      "size": 156
+    },
+    {
+      "path": "data/maps/LA/LAn.ipl",
+      "size": 50290
+    },
+    {
+      "path": "data/maps/LA/LAn2.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/LA/LAn2.ipl",
+      "size": 58379
+    },
+    {
+      "path": "data/maps/LA/LAs.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/LA/LAs.ipl",
+      "size": 156
+    },
+    {
+      "path": "data/maps/LA/LAs2.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/LA/LAs2.ipl",
+      "size": 156
+    },
+    {
+      "path": "data/maps/LA/LAw.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/LA/LAw.ipl",
+      "size": 156
+    },
+    {
+      "path": "data/maps/LA/LAw2.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/LA/LAw2.ipl",
+      "size": 156
+    },
+    {
+      "path": "data/maps/LA/LaWn.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/LA/LaWn.ipl",
+      "size": 156
+    },
+    {
+      "path": "data/maps/LA/LAxref.ide",
+      "size": 68
+    },
+    {
+      "path": "data/maps/LA/\u041a\u043e\u043f\u0438\u044f LAn.IPL",
+      "size": 44537
+    },
+    {
+      "path": "data/maps/lands.IDE",
+      "size": 14601
+    },
+    {
+      "path": "data/maps/leveldes/leveldes.ide",
+      "size": 360
+    },
+    {
+      "path": "data/maps/leveldes/leveldes.ipl",
+      "size": 165
+    },
+    {
+      "path": "data/maps/leveldes/levelmap.ide",
+      "size": 3194
+    },
+    {
+      "path": "data/maps/leveldes/levelmap.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/leveldes/levelxre.IDE",
+      "size": 9901
+    },
+    {
+      "path": "DATA/MAPS/leveldes/levelxre.IDE",
+      "size": 9901
+    },
+    {
+      "path": "data/maps/leveldes/seabed - \u043a\u043e\u043f\u0438\u044f.ipl",
+      "size": 33482
+    },
+    {
+      "path": "data/maps/leveldes/seabed.ide",
+      "size": 12039
+    },
+    {
+      "path": "data/maps/leveldes/seabed.ipl",
+      "size": 34128
+    },
+    {
+      "path": "data/maps/LIBERTY/china_1.IPL",
+      "size": 23642
+    },
+    {
+      "path": "data/maps/LIBERTY/china_2.IPL",
+      "size": 33784
+    },
+    {
+      "path": "data/maps/LIBERTY/empty.IPL",
+      "size": 0
+    },
+    {
+      "path": "data/maps/LIBERTY/heig.IPL",
+      "size": 52
+    },
+    {
+      "path": "data/maps/LIBERTY/\u041a\u043e\u043f\u0438\u044f china_1.IPL",
+      "size": 18541
+    },
+    {
+      "path": "data/maps/LIBERTY/\u041a\u043e\u043f\u0438\u044f china_2.IPL",
+      "size": 26220
+    },
+    {
+      "path": "data/maps/LIBERTY/\u041a\u043e\u043f\u0438\u044f ind_1.IPL",
+      "size": 16060
+    },
+    {
+      "path": "data/maps/LIBERTY/\u041a\u043e\u043f\u0438\u044f p_view1.IPL",
+      "size": 13549
+    },
+    {
+      "path": "data/maps/LIBERTY/\u041a\u043e\u043f\u0438\u044f red_l.IPL",
+      "size": 30850
+    },
+    {
+      "path": "data/maps/LIBERTY/\u041a\u043e\u043f\u0438\u044f saint2.IPL",
+      "size": 16097
+    },
+    {
+      "path": "data/maps/LIBERTY/\u041a\u043e\u043f\u0438\u044f saint3.IPL",
+      "size": 25443
+    },
+    {
+      "path": "data/maps/LIBERTY/\u041a\u043e\u043f\u0438\u044f saint4.IPL",
+      "size": 20916
+    },
+    {
+      "path": "data/maps/LIBERTY/\u041a\u043e\u043f\u0438\u044f saint_m.IPL",
+      "size": 16125
+    },
+    {
+      "path": "data/maps/lods.IPL",
+      "size": 74189
+    },
+    {
+      "path": "data/maps/M_CITY/d_towns - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 85825
+    },
+    {
+      "path": "data/maps/M_CITY/d_towns.IPL",
+      "size": 90562
+    },
+    {
+      "path": "data/maps/M_CITY/d_townw - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 231890
+    },
+    {
+      "path": "data/maps/M_CITY/docks_1 - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 68050
+    },
+    {
+      "path": "data/maps/M_CITY/docks_1.IPL",
+      "size": 69215
+    },
+    {
+      "path": "data/maps/M_CITY/empty.IPL",
+      "size": 1382
+    },
+    {
+      "path": "data/maps/M_CITY/harlem - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 95228
+    },
+    {
+      "path": "data/maps/M_CITY/harlem.IPL",
+      "size": 114560
+    },
+    {
+      "path": "data/maps/M_CITY/italy.IPL",
+      "size": 89737
+    },
+    {
+      "path": "data/maps/M_CITY/italy_2 - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 68265
+    },
+    {
+      "path": "data/maps/M_CITY/italy_2.IPL",
+      "size": 73789
+    },
+    {
+      "path": "data/maps/M_CITY/italy__.IPL",
+      "size": 74275
+    },
+    {
+      "path": "data/maps/M_CITY/kings.IPL",
+      "size": 127022
+    },
+    {
+      "path": "data/maps/mainla.ide",
+      "size": 101610
+    },
+    {
+      "path": "data/maps/mainla.ipl",
+      "size": 374029
+    },
+    {
+      "path": "data/maps/mainla2.ipl",
+      "size": 114854
+    },
+    {
+      "path": "data/maps/mainland/Airport.ide",
+      "size": 6703
+    },
+    {
+      "path": "data/maps/mainland/Airport.ipl",
+      "size": 12550
+    },
+    {
+      "path": "data/maps/mainland/Airportn.ide",
+      "size": 3379
+    },
+    {
+      "path": "data/maps/mainland/Airportn.ipl",
+      "size": 5944
+    },
+    {
+      "path": "data/maps/mainland/Docks.ide",
+      "size": 5693
+    },
+    {
+      "path": "data/maps/mainland/Docks.ipl",
+      "size": 11534
+    },
+    {
+      "path": "data/maps/mainland/Downtown.ide",
+      "size": 6566
+    },
+    {
+      "path": "data/maps/mainland/Downtown.ipl",
+      "size": 10939
+    },
+    {
+      "path": "data/maps/mainland/Downtows.ide",
+      "size": 3802
+    },
+    {
+      "path": "data/maps/mainland/Downtows.ipl",
+      "size": 6333
+    },
+    {
+      "path": "data/maps/mainland/Haiti.ide",
+      "size": 3319
+    },
+    {
+      "path": "data/maps/mainland/Haiti.ipl",
+      "size": 6246
+    },
+    {
+      "path": "data/maps/mainland/Haitin.ide",
+      "size": 3351
+    },
+    {
+      "path": "data/maps/mainland/Haitin.ipl",
+      "size": 6123
+    },
+    {
+      "path": "data/maps/mainland/Littleha.ide",
+      "size": 8006
+    },
+    {
+      "path": "data/maps/mainland/Littleha.ipl",
+      "size": 14144
+    },
+    {
+      "path": "data/maps/MAPKIN.IDE",
+      "size": 213
+    },
+    {
+      "path": "data/maps/mct.IDE",
+      "size": 18929
+    },
+    {
+      "path": "data/maps/mct_1.IPL",
+      "size": 77103
+    },
+    {
+      "path": "data/maps/mct_1x.IPL",
+      "size": 67917
+    },
+    {
+      "path": "data/maps/mct_2 - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 78234
+    },
+    {
+      "path": "data/maps/mct_2.IPL",
+      "size": 88211
+    },
+    {
+      "path": "data/maps/mct_3 - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 78537
+    },
+    {
+      "path": "data/maps/mct_3.IPL",
+      "size": 86758
+    },
+    {
+      "path": "data/maps/mct_4 - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 130032
+    },
+    {
+      "path": "data/maps/mct_4.IPL",
+      "size": 144102
+    },
+    {
+      "path": "data/maps/mct_5 - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 49942
+    },
+    {
+      "path": "data/maps/mct_5.IPL",
+      "size": 57159
+    },
+    {
+      "path": "data/maps/mct_6 - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 113912
+    },
+    {
+      "path": "data/maps/mct_6.IPL",
+      "size": 133493
+    },
+    {
+      "path": "data/maps/mct_7 - \u043a\u043e\u043f\u0438\u044f (2).IPL",
+      "size": 119194
+    },
+    {
+      "path": "data/maps/mct_7.IPL",
+      "size": 255876
+    },
+    {
+      "path": "data/maps/mct_7_.IPL",
+      "size": 205377
+    },
+    {
+      "path": "data/maps/mct_8 - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 83568
+    },
+    {
+      "path": "data/maps/mct_8.IPL",
+      "size": 31798
+    },
+    {
+      "path": "data/maps/MOTOR/d_towns.IPL",
+      "size": 85825
+    },
+    {
+      "path": "data/maps/MOTOR/empty.IPL",
+      "size": 0
+    },
+    {
+      "path": "data/maps/MOTOR/mct_1 - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 67917
+    },
+    {
+      "path": "data/maps/nature.IDE",
+      "size": 3271
+    },
+    {
+      "path": "data/maps/objects.IDE",
+      "size": 9042
+    },
+    {
+      "path": "data/maps/occlu.ipl",
+      "size": 11
+    },
+    {
+      "path": "data/maps/occluint.ipl",
+      "size": 11
+    },
+    {
+      "path": "data/maps/occluLA.ipl",
+      "size": 11
+    },
+    {
+      "path": "data/maps/occlusf.ipl",
+      "size": 11
+    },
+    {
+      "path": "data/maps/occluveg.ipl",
+      "size": 11
+    },
+    {
+      "path": "data/maps/p_view1.IPL",
+      "size": 18699
+    },
+    {
+      "path": "data/maps/palm.IPL",
+      "size": 3909
+    },
+    {
+      "path": "data/maps/palm_1.IPL",
+      "size": 16023
+    },
+    {
+      "path": "DATA/MAPS/paths.IMG",
+      "size": 135168
+    },
+    {
+      "path": "data/maps/paths.ipl",
+      "size": 2658607
+    },
+    {
+      "path": "data/maps/paths2.ipl",
+      "size": 2292241
+    },
+    {
+      "path": "data/maps/paths3.ipl",
+      "size": 2428066
+    },
+    {
+      "path": "data/maps/paths4.ipl",
+      "size": 253014
+    },
+    {
+      "path": "data/maps/paths5.ipl",
+      "size": 457678
+    },
+    {
+      "path": "data/maps/pine_1.IPL",
+      "size": 1849
+    },
+    {
+      "path": "data/maps/portland - \u043a\u043e\u043f\u0438\u044f.IPL",
+      "size": 94429
+    },
+    {
+      "path": "data/maps/portland.IPL",
+      "size": 117116
+    },
+    {
+      "path": "data/maps/PORTLAND/EMPTY.IPL",
+      "size": 2
+    },
+    {
+      "path": "data/maps/PORTLAND/port_add.IPL",
+      "size": 7126
+    },
+    {
+      "path": "data/maps/PORTLAND/portland_1.IPL",
+      "size": 35535
+    },
+    {
+      "path": "data/maps/PORTLAND/portland_2.IPL",
+      "size": 15233
+    },
+    {
+      "path": "data/maps/PORTLAND/portland_3.IPL",
+      "size": 28350
+    },
+    {
+      "path": "data/maps/PORTLAND/portland_4.IPL",
+      "size": 48878
+    },
+    {
+      "path": "data/maps/PORTLAND/portland_5.IPL",
+      "size": 19914
+    },
+    {
+      "path": "data/maps/PORTLAND/portland_6.IPL",
+      "size": 52118
+    },
+    {
+      "path": "data/maps/PORTLAND/veg_add.IPL",
+      "size": 12193
+    },
+    {
+      "path": "data/maps/PORTLAND/\u041a\u043e\u043f\u0438\u044f (2) portland_6.IPL",
+      "size": 29326
+    },
+    {
+      "path": "data/maps/PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_1.IPL",
+      "size": 23112
+    },
+    {
+      "path": "data/maps/PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_2.IPL",
+      "size": 9005
+    },
+    {
+      "path": "data/maps/PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_3.IPL",
+      "size": 17272
+    },
+    {
+      "path": "data/maps/PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_4.IPL",
+      "size": 26338
+    },
+    {
+      "path": "data/maps/PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_5.IPL",
+      "size": 13438
+    },
+    {
+      "path": "data/maps/PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_6.IPL",
+      "size": 28328
+    },
+    {
+      "path": "data/maps/PORTLAND1/EMPTY.IPL",
+      "size": 2
+    },
+    {
+      "path": "data/maps/PORTLAND1/port_add.IPL",
+      "size": 7126
+    },
+    {
+      "path": "data/maps/PORTLAND1/portland_1.IPL",
+      "size": 35358
+    },
+    {
+      "path": "data/maps/PORTLAND1/portland_2.IPL",
+      "size": 15238
+    },
+    {
+      "path": "data/maps/PORTLAND1/portland_3.IPL",
+      "size": 28332
+    },
+    {
+      "path": "data/maps/PORTLAND1/portland_4.IPL",
+      "size": 48897
+    },
+    {
+      "path": "data/maps/PORTLAND1/portland_5.IPL",
+      "size": 19910
+    },
+    {
+      "path": "data/maps/PORTLAND1/portland_6.IPL",
+      "size": 50138
+    },
+    {
+      "path": "data/maps/PORTLAND1/veg_add.IPL",
+      "size": 12193
+    },
+    {
+      "path": "data/maps/PORTLAND1/\u041a\u043e\u043f\u0438\u044f portland_1.IPL",
+      "size": 23112
+    },
+    {
+      "path": "data/maps/PORTLAND1/\u041a\u043e\u043f\u0438\u044f portland_2.IPL",
+      "size": 9005
+    },
+    {
+      "path": "data/maps/PORTLAND1/\u041a\u043e\u043f\u0438\u044f portland_3.IPL",
+      "size": 17272
+    },
+    {
+      "path": "data/maps/PORTLAND1/\u041a\u043e\u043f\u0438\u044f portland_4.IPL",
+      "size": 26338
+    },
+    {
+      "path": "data/maps/PORTLAND1/\u041a\u043e\u043f\u0438\u044f portland_5.IPL",
+      "size": 13438
+    },
+    {
+      "path": "data/maps/PORTLAND1/\u041a\u043e\u043f\u0438\u044f portland_6.IPL",
+      "size": 28328
+    },
+    {
+      "path": "data/maps/props.IPL",
+      "size": 11206
+    },
+    {
+      "path": "data/maps/props_1.IPL",
+      "size": 20061
+    },
+    {
+      "path": "data/maps/red_l.IPL",
+      "size": 48718
+    },
+    {
+      "path": "data/maps/rip1.1.ide",
+      "size": 29609
+    },
+    {
+      "path": "DATA/MAPS/rip1.1.IDE",
+      "size": 29609
+    },
+    {
+      "path": "data/maps/rip1.1.ipl",
+      "size": 63264
+    },
+    {
+      "path": "DATA/MAPS/rip1.1.IPL",
+      "size": 63264
+    },
+    {
+      "path": "data/maps/rip1.2.ide",
+      "size": 79502
+    },
+    {
+      "path": "DATA/MAPS/rip1.2.IDE",
+      "size": 79502
+    },
+    {
+      "path": "data/maps/rip1.2.ipl",
+      "size": 176452
+    },
+    {
+      "path": "DATA/MAPS/rip1.2.IPL",
+      "size": 176452
+    },
+    {
+      "path": "data/maps/rip1.3.ide",
+      "size": 36037
+    },
+    {
+      "path": "DATA/MAPS/rip1.3.IDE",
+      "size": 36037
+    },
+    {
+      "path": "data/maps/rip1.3.ipl",
+      "size": 154635
+    },
+    {
+      "path": "DATA/MAPS/rip1.3.IPL",
+      "size": 154635
+    },
+    {
+      "path": "data/maps/rip1.ide",
+      "size": 32559
+    },
+    {
+      "path": "DATA/MAPS/rip1.IDE",
+      "size": 32559
+    },
+    {
+      "path": "data/maps/rip1.ipl",
+      "size": 84252
+    },
+    {
+      "path": "DATA/MAPS/rip1.IPL",
+      "size": 84252
+    },
+    {
+      "path": "data/maps/rip10.ide",
+      "size": 21990
+    },
+    {
+      "path": "DATA/MAPS/rip10.IDE",
+      "size": 21990
+    },
+    {
+      "path": "data/maps/rip10.ipl",
+      "size": 64246
+    },
+    {
+      "path": "DATA/MAPS/rip10.IPL",
+      "size": 64246
+    },
+    {
+      "path": "data/maps/rip11.ide",
+      "size": 17819
+    },
+    {
+      "path": "DATA/MAPS/rip11.IDE",
+      "size": 17819
+    },
+    {
+      "path": "data/maps/rip11.ipl",
+      "size": 61597
+    },
+    {
+      "path": "DATA/MAPS/rip11.IPL",
+      "size": 61597
+    },
+    {
+      "path": "data/maps/rip12.ide",
+      "size": 7354
+    },
+    {
+      "path": "DATA/MAPS/rip12.IDE",
+      "size": 7354
+    },
+    {
+      "path": "data/maps/rip12.ipl",
+      "size": 17939
+    },
+    {
+      "path": "DATA/MAPS/rip12.IPL",
+      "size": 17939
+    },
+    {
+      "path": "data/maps/rip13.ide",
+      "size": 466
+    },
+    {
+      "path": "DATA/MAPS/rip13.IDE",
+      "size": 466
+    },
+    {
+      "path": "data/maps/rip13.ipl",
+      "size": 106224
+    },
+    {
+      "path": "DATA/MAPS/rip13.IPL",
+      "size": 106224
+    },
+    {
+      "path": "data/maps/rip14.ipl",
+      "size": 10117
+    },
+    {
+      "path": "DATA/MAPS/rip14.IPL",
+      "size": 10117
+    },
+    {
+      "path": "data/maps/rip2.ide",
+      "size": 17479
+    },
+    {
+      "path": "DATA/MAPS/rip2.IDE",
+      "size": 17479
+    },
+    {
+      "path": "data/maps/rip2.ipl",
+      "size": 42393
+    },
+    {
+      "path": "DATA/MAPS/rip2.IPL",
+      "size": 42393
+    },
+    {
+      "path": "data/maps/rip3.ide",
+      "size": 17218
+    },
+    {
+      "path": "DATA/MAPS/rip3.IDE",
+      "size": 17218
+    },
+    {
+      "path": "data/maps/rip3.ipl",
+      "size": 37817
+    },
+    {
+      "path": "DATA/MAPS/rip3.IPL",
+      "size": 37817
+    },
+    {
+      "path": "data/maps/rip4.ide",
+      "size": 5544
+    },
+    {
+      "path": "DATA/MAPS/rip4.IDE",
+      "size": 5544
+    },
+    {
+      "path": "data/maps/rip4.ipl",
+      "size": 11745
+    },
+    {
+      "path": "DATA/MAPS/rip4.IPL",
+      "size": 11745
+    },
+    {
+      "path": "data/maps/rip5.ide",
+      "size": 4164
+    },
+    {
+      "path": "DATA/MAPS/rip5.IDE",
+      "size": 4164
+    },
+    {
+      "path": "data/maps/rip5.ipl",
+      "size": 9082
+    },
+    {
+      "path": "DATA/MAPS/rip5.IPL",
+      "size": 9082
+    },
+    {
+      "path": "data/maps/rip6.ide",
+      "size": 6303
+    },
+    {
+      "path": "DATA/MAPS/rip6.IDE",
+      "size": 6303
+    },
+    {
+      "path": "data/maps/rip6.ipl",
+      "size": 14639
+    },
+    {
+      "path": "DATA/MAPS/rip6.IPL",
+      "size": 14639
+    },
+    {
+      "path": "data/maps/rip7.ide",
+      "size": 8122
+    },
+    {
+      "path": "DATA/MAPS/rip7.IDE",
+      "size": 8122
+    },
+    {
+      "path": "data/maps/rip7.ipl",
+      "size": 17444
+    },
+    {
+      "path": "DATA/MAPS/rip7.IPL",
+      "size": 17444
+    },
+    {
+      "path": "data/maps/rip8.ide",
+      "size": 938
+    },
+    {
+      "path": "DATA/MAPS/rip8.IDE",
+      "size": 938
+    },
+    {
+      "path": "data/maps/rip8.ipl",
+      "size": 1947
+    },
+    {
+      "path": "DATA/MAPS/rip8.IPL",
+      "size": 1947
+    },
+    {
+      "path": "data/maps/rip9.ide",
+      "size": 13737
+    },
+    {
+      "path": "DATA/MAPS/rip9.IDE",
+      "size": 13737
+    },
+    {
+      "path": "data/maps/rip9.ipl",
+      "size": 29671
+    },
+    {
+      "path": "DATA/MAPS/rip9.IPL",
+      "size": 29671
+    },
+    {
+      "path": "data/maps/road.IDE",
+      "size": 3675
+    },
+    {
+      "path": "data/maps/rus.IPL",
+      "size": 34140
+    },
+    {
+      "path": "data/maps/sabway/sabway.ide",
+      "size": 96
+    },
+    {
+      "path": "data/maps/sabway/sabway.IPL",
+      "size": 2637
+    },
+    {
+      "path": "data/maps/saint2.IPL",
+      "size": 23036
+    },
+    {
+      "path": "data/maps/saint3.IPL",
+      "size": 38285
+    },
+    {
+      "path": "data/maps/saint4.IPL",
+      "size": 29711
+    },
+    {
+      "path": "data/maps/saint_m.IPL",
+      "size": 22985
+    },
+    {
+      "path": "data/maps/SF/SFe.ide",
+      "size": 16224
+    },
+    {
+      "path": "data/maps/SF/SFe.ipl",
+      "size": 26707
+    },
+    {
+      "path": "data/maps/SF/SFn.ide",
+      "size": 11219
+    },
+    {
+      "path": "data/maps/SF/SFn.ipl",
+      "size": 26201
+    },
+    {
+      "path": "data/maps/SF/SFs.ide",
+      "size": 18948
+    },
+    {
+      "path": "data/maps/SF/SFs.ipl",
+      "size": 37969
+    },
+    {
+      "path": "data/maps/SF/SFSe.ide",
+      "size": 30227
+    },
+    {
+      "path": "data/maps/SF/SFSe.ipl",
+      "size": 53359
+    },
+    {
+      "path": "data/maps/SF/SFw.ide",
+      "size": 16473
+    },
+    {
+      "path": "data/maps/SF/SFw.ipl",
+      "size": 29247
+    },
+    {
+      "path": "data/maps/SF/SFxref.ide",
+      "size": 4631
+    },
+    {
+      "path": "data/maps/shts.IDE",
+      "size": 14579
+    },
+    {
+      "path": "data/maps/startland/automspr.IPL",
+      "size": 38729
+    },
+    {
+      "path": "data/maps/startland/startland.IDE",
+      "size": 6468
+    },
+    {
+      "path": "data/maps/startland/startland.IPL",
+      "size": 328167
+    },
+    {
+      "path": "data/maps/startland2/automspr2.IPL",
+      "size": 45825
+    },
+    {
+      "path": "data/maps/startland2/startland2.IDE",
+      "size": 7536
+    },
+    {
+      "path": "data/maps/startland2/startland2.IPL",
+      "size": 341214
+    },
+    {
+      "path": "data/maps/startland3/automspr3.IPL",
+      "size": 48587
+    },
+    {
+      "path": "data/maps/startland3/startland3.IDE",
+      "size": 5963
+    },
+    {
+      "path": "data/maps/startland3/startland3.IPL",
+      "size": 239326
+    },
+    {
+      "path": "data/maps/startland4/automspr4.IPL",
+      "size": 813
+    },
+    {
+      "path": "data/maps/startland4/startland4.IDE",
+      "size": 1280
+    },
+    {
+      "path": "data/maps/startland4/startland4.IPL",
+      "size": 48849
+    },
+    {
+      "path": "data/maps/STAUNTON/staunton_1.IPL",
+      "size": 37840
+    },
+    {
+      "path": "data/maps/STAUNTON/\u041a\u043e\u043f\u0438\u044f staunton_1.IPL",
+      "size": 20572
+    },
+    {
+      "path": "data/maps/staunton_1.IPL",
+      "size": 37840
+    },
+    {
+      "path": "data/maps/sub.IPL",
+      "size": 614
+    },
+    {
+      "path": "data/maps/testbed.ide",
+      "size": 54
+    },
+    {
+      "path": "data/maps/testbed.ipl",
+      "size": 203
+    },
+    {
+      "path": "data/maps/tree.IPL",
+      "size": 3907
+    },
+    {
+      "path": "data/maps/trees_map.ide",
+      "size": 2919
+    },
+    {
+      "path": "data/maps/trees_map.ipl",
+      "size": 261224
+    },
+    {
+      "path": "data/maps/tunnels.ipl",
+      "size": 163
+    },
+    {
+      "path": "data/maps/txd.ide",
+      "size": 323
+    },
+    {
+      "path": "data/maps/ty.IPL",
+      "size": 0
+    },
+    {
+      "path": "data/maps/vcsa.IDE",
+      "size": 1766
+    },
+    {
+      "path": "DATA/MAPS/vcsa.IDE",
+      "size": 1766
+    },
+    {
+      "path": "data/maps/vcsa.IPL",
+      "size": 312
+    },
+    {
+      "path": "DATA/MAPS/vcsa.ipl",
+      "size": 312
+    },
+    {
+      "path": "data/maps/vcsa_map_1.IPL",
+      "size": 104
+    },
+    {
+      "path": "data/maps/vegas/vegasE.ide",
+      "size": 66
+    },
+    {
+      "path": "data/maps/vegas/vegasE.ipl",
+      "size": 152
+    },
+    {
+      "path": "data/maps/vegas/VegasN.ide",
+      "size": 64
+    },
+    {
+      "path": "data/maps/vegas/vegasN.ipl",
+      "size": 156
+    },
+    {
+      "path": "data/maps/vegas/VegasS.ide",
+      "size": 64
+    },
+    {
+      "path": "data/maps/vegas/vegasS.ipl",
+      "size": 156
+    },
+    {
+      "path": "data/maps/vegas/VegasW.ide",
+      "size": 64
+    },
+    {
+      "path": "data/maps/vegas/vegasW.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/vegas/vegaxref.ide",
+      "size": 64
+    },
+    {
+      "path": "data/maps/vegas/vegaxref.ipl",
+      "size": 154
+    },
+    {
+      "path": "data/maps/veh_mods/veh_mods.ide",
+      "size": 7323
+    },
+    {
+      "path": "DATA/MAPS/veh_mods/veh_mods.IDE",
+      "size": 7323
+    },
+    {
+      "path": "data/maps/WASTE.IDE",
+      "size": 4374
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/EMPTY.IPL",
+      "size": 2
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/port_add.IPL",
+      "size": 7126
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/portland_1.IPL",
+      "size": 35357
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/portland_2.IPL",
+      "size": 15233
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/portland_3.IPL",
+      "size": 28370
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/portland_4.IPL",
+      "size": 48878
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/portland_5.IPL",
+      "size": 19908
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/portland_6.IPL",
+      "size": 50117
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/veg_add.IPL",
+      "size": 12193
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_1.IPL",
+      "size": 23112
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_2.IPL",
+      "size": 9005
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_3.IPL",
+      "size": 17272
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_4.IPL",
+      "size": 26338
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_5.IPL",
+      "size": 13438
+    },
+    {
+      "path": "data/maps/\u041a\u043e\u043f\u0438\u044f PORTLAND/\u041a\u043e\u043f\u0438\u044f portland_6.IPL",
+      "size": 28328
+    },
+    {
+      "path": "DATA/PEDS.IDE",
+      "size": 33401
+    },
+    {
+      "path": "DATA/VEHICLES.IDE",
+      "size": 21093
+    },
+    {
+      "path": "MODELS/COLL/WEAPONS.COL",
+      "size": 560
+    },
+    {
+      "path": "SAMP/default.dat",
+      "size": 577
+    },
+    {
+      "path": "SAMP/gta.dat",
+      "size": 1526
+    },
+    {
+      "path": "SAMP/SAMP.IDE",
+      "size": 87875
+    },
+    {
+      "path": "SAMP/script.img",
+      "size": 4096
+    },
+    {
+      "path": "TEXDB/GTA_INT.IMG",
+      "size": 32276480
+    },
+    {
+      "path": "TEXDB/SAMPCOL.IMG",
+      "size": 6623232
+    }
+  ]
+}

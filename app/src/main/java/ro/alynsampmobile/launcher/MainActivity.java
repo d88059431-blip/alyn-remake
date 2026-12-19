@@ -145,23 +145,41 @@ public class MainActivity extends AppCompatActivity implements MaxAdListener, Ma
         });
 
         playLayout.setOnClickListener(v -> {
-            SharedPreferences nickPrefs = getSharedPreferences("samp_settings", MODE_PRIVATE);
-            String nickname = nickPrefs.getString("nick_name", "samp_player");
-            if (nickname == null || nickname.trim().isEmpty()) nickname = "samp_player";
-            nickPrefs.edit().putString("nick_name", nickname).apply();
-            getSharedPreferences("samp_server", MODE_PRIVATE).edit()
-                    .putString("host", "51.83.49.125")
-                    .putString("port", "29411")
-                    .putString("password", "")
-                    .apply();
-            Utils.saveSettings(this);
-            try {
-                android.content.Intent intent = new android.content.Intent(MainActivity.this, ro.alynsampmobile.game.SAMP.class);
-                intent.putExtra("extra_check", "alynsampmobile1337");
-                startActivity(intent);
-            } catch (Exception e) {
-                Log.e("DreamRP", "Failed to launch game", e);
-                Toast.makeText(this, "Game launch failed", Toast.LENGTH_LONG).show();
+            // check if play tab is already selected or not.
+            if (selectedTab != 2) {
+                // set play fragment
+                getSupportFragmentManager().beginTransaction()
+                        .setReorderingAllowed(true)
+                        .replace(R.id.fragmentContainer, ServersPageFragment.class, null)
+                        .commit();
+
+                // unselect other tabs expect play tab
+                homeTxt.setVisibility(View.GONE);
+                settingsTxt.setVisibility(View.GONE);
+                supportTxt.setVisibility(View.GONE);
+
+                homeImage.setImageResource(R.drawable.home_icon);
+                settingsImage.setImageResource(R.drawable.settings_icon);
+                supportImage.setImageResource(R.drawable.support_icon);
+
+                homeLayout.setBackgroundColor(ContextCompat.getColor(MainActivity.this, android.R.color.transparent));
+                settingsLayout.setBackgroundColor(ContextCompat.getColor(MainActivity.this, android.R.color.transparent));
+                supportLayout.setBackgroundColor(ContextCompat.getColor(MainActivity.this, android.R.color.transparent));
+
+                // select home tab
+                playTxt.setVisibility(View.VISIBLE);
+                playImage.setImageResource(R.drawable.play_selected_icon);
+                playLayout.setBackgroundResource(R.drawable.round_back_navbg);
+
+                // create animation
+                ScaleAnimation scaleAnimation = new ScaleAnimation(0.8f, 1.0f, 1f, 1f, Animation.RELATIVE_TO_SELF, 1.0f, Animation.RELATIVE_TO_SELF, 0.0f);
+                scaleAnimation.setDuration(200);
+                scaleAnimation.setFillAfter(true);
+                playLayout.startAnimation(scaleAnimation);
+
+                // set 2nd tab as selected tab
+                selectedTab = 2;
+
             }
         });
 
