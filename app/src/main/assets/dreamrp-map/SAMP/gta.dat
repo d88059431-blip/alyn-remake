@@ -38,9 +38,9 @@ IDE SAMP\SAMP.IDE
 IDE DATA\MAPS\veh_mods\veh_mods.IDE
 
 # have to load map.zon before any of the IPLs
-IPL DATA\MAP.ZON
+#IPL DATA\MAP.ZON
 # IPL DATA\NAVIG.ZON
-IPL DATA\INFO.ZON
+#IPL DATA\INFO.ZON
 
 # Scene information
 
